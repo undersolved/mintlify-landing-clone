@@ -13,11 +13,14 @@ A modern, responsive landing page clone inspired by Mintlify's design, featuring
 
 ## Screenshots
 
-(screenshots/ss1.png)
+![Homepage](Screenshots/ss1.png)
+*Homepage with glassmorphism navbar and hero section*
 
-(screenshots/ss2.png)
+![Email Section](Screenshots/ss2.png)
+*Glass-effect email subscription component*
 
-(screenshots/ss4.png)
+![Footer](Screenshots/ss4.png)
+*Three-column footer with organized navigation*
 
 ## Technologies Used
 
@@ -36,7 +39,7 @@ A modern, responsive landing page clone inspired by Mintlify's design, featuring
 ├── bg-light.svg
 ├── mintlify-wordmark.svg
 ├── logo.svg
-└── screenshots/
+└── Screenshots/
     ├── ss1.png
     ├── ss2.png
     └── ss4.png
