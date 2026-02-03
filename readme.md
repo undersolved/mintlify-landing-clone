@@ -51,29 +51,7 @@ A modern, responsive landing page clone inspired by Mintlify's design, featuring
 2. Open `index.html` in your browser
 3. No build process or dependencies required
 
-## Key CSS Features
 
-### Glassmorphism Effect
-```css
-background-color: rgba(255, 255, 255, 0.2);
-backdrop-filter: blur(10px);
-border-radius: 16px;
-border: 1px solid rgba(255, 255, 255, 0.3);
-```
-
-### Centered Layout
-```css
-body {
-  margin: 0 auto;
-  max-width: calc(100% - 400px);
-}
-```
-
-### Hover Effects
-```css
-transform: scale(1.05);
-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-```
 
 ## Customization
 
